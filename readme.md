@@ -29,7 +29,7 @@ for Optical Remote Sensing
 
 ### 🔍️🔍️ NEWS
 
-- [2025/11/05] ✨✨ Update Pre-Training && Classification Code.
+- [2026/11/05] ✨✨ Update Pre-Training && Classification Code.
 - [2025/11/17] ✨✨ Init Repo.
 
 [//]: # (- [2025/11/17] ✨✨ The [arxiv] paper will coming soon.)
@@ -37,8 +37,8 @@ for Optical Remote Sensing
 ### 📄📄 TODO
 
 - ❎ submit to arxiv
-- ❎ upload training code
-- ❎ upload model weights
+- ✅ upload training code
+- ✅ upload model weights
 
 ## Clone Repo
 
